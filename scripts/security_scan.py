@@ -13,6 +13,8 @@ import re
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 KNOWN_PAYLOADS = {'baecd750d0a11f1eea428a5a07dc53ef1b8227affb5deb86d43d254b031a2ebe'}
 HEX_STRING = re.compile(r"['\"][0-9a-fA-F]{512,}['\"]")
